@@ -2,7 +2,7 @@
 
 [![Your website. Now talking. Try the free Singularity Avatar beta.](https://avatar.singularitymachines.si/assets/singularity-avatar-preview.png)](https://avatar.singularitymachines.si/)
 
-**[Try the free public beta](https://avatar.singularitymachines.si/)** · [Report a bug or suggest a feature](https://github.com/ThirDecade2020/SingularityAvatar/issues) · [Singularity Machines](https://singularitymachines.si/)
+**[Try the free public beta](https://avatar.singularitymachines.si/)** · [▶ Watch the promo (15 seconds, MP4)](media/SingularityAvatarPromoVideo.mp4) · [Report a bug or suggest a feature](https://github.com/ThirDecade2020/SingularityAvatar/issues) · [Singularity Machines](https://singularitymachines.si/)
 
 Turn a website walkthrough into a narrated MP4. You guide the tour while an AI presenter reads your script. No camera, microphone or payment details required.
 
